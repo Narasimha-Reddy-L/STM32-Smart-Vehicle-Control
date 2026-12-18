@@ -75,6 +75,24 @@ It integrates Bluetooth communication, motor control, accelerometer-based monito
 | TIM2 | PWM motor speed control |
 | SysTick | Timing and delays |
 
+## STM32F446RE Pin Configuration
+
+| Peripheral | Function | STM32 Pin |
+|---|---|---|
+| USART3 | HC-06 Bluetooth TX | PC10 |
+| USART3 | HC-06 Bluetooth RX | PC11 |
+| I2C1 | LCD SCL | PB6 |
+| I2C1 | LCD SDA | PB7 |
+| SPI1 | ADXL345 SCK | PA5 |
+| SPI1 | ADXL345 MISO | PA6 |
+| SPI1 | ADXL345 MOSI | PA7 |
+| SPI1 | ADXL345 Chip Select | PC3 |
+| TIM2 CH1 | Motor PWM (ENA) | PA0 |
+| GPIO | Motor direction control | PB0–PB3 |
+| GPIO | Right indicator | PC12 |
+| GPIO | Left indicator | PC13 |
+| GPIO | Headlight | PC1 |
+
 ## Software Architecture
 
 The project follows a modular programming approach. Each peripheral and functional module is implemented using separate C source and header files.
